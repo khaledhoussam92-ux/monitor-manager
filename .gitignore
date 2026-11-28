@@ -1,0 +1,20 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Signing (never commit keys)
+*.keystore
+*.jks
+keystore.properties
